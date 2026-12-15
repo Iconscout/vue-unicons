@@ -1,13 +1,18 @@
 {
   "name": "@iconscout/vue-unicons",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "1,200+ Unicons Line icons by IconScout as Vue 2 components",
   "main": "./lib/cjs/index.js",
   "module": "./index.js",
   "sideEffects": false,
   "exports": {
-    "require": "./lib/cjs/index.js",
-    "import": "./index.js"
+    ".": {
+      "import": "./index.js",
+      "require": "./lib/cjs/index.js"
+    },
+    "./icons/*.vue": "./icons/*.vue",
+    "./icons/*": "./icons/*.vue",
+    "./package.json": "./package.json"
   },
   "scripts": {
     "generate": "node ./build/generate.js && webpack"
