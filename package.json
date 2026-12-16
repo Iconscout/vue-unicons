@@ -1,6 +1,6 @@
 {
   "name": "@iconscout/vue-unicons",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "1,200+ Unicons Line icons by IconScout as Vue 2 components",
   "main": "./lib/cjs/index.js",
   "module": "./index.js",
@@ -44,7 +44,7 @@
   "devDependencies": {
     "@babel/core": "^7.10.5",
     "@babel/preset-env": "^7.10.4",
-    "@iconscout/unicons": "^4.3.0",
+    "@iconscout/unicons": "^4.3.1",
     "babel-loader": "^8.4.1",
     "cheerio": "^1.0.0",
     "css-loader": "^4.3.0",
