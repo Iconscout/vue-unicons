@@ -7,7 +7,7 @@
 
 > This package is for **Vue 2** (2.6 or later). On Vue 3, use `UniIcon` from [`@iconscout/unicons/vue`](https://github.com/Iconscout/unicons#vue), which covers every Unicons style.
 
-Browse and search the icons on [iconscout.com/unicons](https://iconscout.com/unicons/free-line-icons?utm_source=github&utm_medium=readme&utm_campaign=vue-unicons).
+Browse and search the icons on [iconscout.com/unicons](https://iconscout.com/unicons/free-line-icons?utm_source=github&utm_medium=readme&utm_campaign=vue-unicons). For setup guides and examples, read the [Unicons for Vue docs](https://docs.iconscout.com/docs/unicons/vue).
 
 ## Install
 
